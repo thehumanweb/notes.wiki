@@ -11,4 +11,4 @@ As well as possible add-on goals:
 * Be a great brand 
 
 Ways to accomplish this:
-* X% investment of any cryptocurrency transactions into a project/hardware/brand 'coin'
+* 0-100% investment on top of any cryptocurrency transactions into a project/hardware/brand 'coin'
