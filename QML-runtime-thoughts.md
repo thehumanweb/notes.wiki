@@ -14,4 +14,5 @@ A QML/JS application within the Human Web lives inside the following application
 * gRPC library lets you register local gRPC servers
 * Nest Manager lets you publish those servers as Tor hidden services
 * The Nest Manager gives you a gRPC channel to a Digital Self gRPC server, where you can register named IPFS hashes and passphrases with in a standard file system fashion.
+* The Nest Manager can help you with stating cache or publish policies on certain IPFS objects (get off device quickly, available for reading always, store in local network, store for global access, etc)
 * If you need heavy computation needed on IPFS objects, spawn a Go based process with the Nest Manager by passing IPFS hash of the source code and sufficient Digital Self containing the objects and speak to the process over gRPC.
