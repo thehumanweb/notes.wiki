@@ -1,0 +1,14 @@
+We should find a way to monetary incentivise in a trustless, decentralized manner:
+* Developing the software
+* Using the software
+* Helping others to begin using the software too
+* Providing services for the software
+* Constructing succesful temes
+
+As well as possible add-on goals:
+* Do great software
+* Do great hardware
+* Be a great brand 
+
+Ways to accomplish this:
+* X% investment of any cryptocurrency transactions into a project/hardware/brand 'coin'
