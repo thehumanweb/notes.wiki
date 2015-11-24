@@ -1,7 +1,7 @@
-We should find a way to monetary incentivise in a trustless, decentralized manner:
+We should find a way to monetary incentivise in a trustless, decentralized manner (Ethereum):
 * Developing the software
 * Using the software
-* Helping others to begin using the software too
+* Helping others to begin and keep using the software too
 * Providing services for the software
 * Constructing succesful temes
 
