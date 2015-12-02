@@ -17,6 +17,8 @@ Pseudocode:
     
        def initFromHash(hash, encryptionKey):
           self.theSet = new 2PSet
+          self.encryptionKey = encryptionKey
+          self.hash = hash
           IPFS.pin(hash)
     
           # Need signature too/hash for verifying the state isn't corrupt
@@ -29,12 +31,12 @@ Pseudocode:
        def updateFromOthers():
           participants = IPFS.DHT.findprovs(self.hash) # a list of PeerIDs
           for participant in participants:
-            participantState = IPFS.get("ipns/2PSet/" + hash).decrypt(randomKey).deserialize() # to a 2PSet
+            participantState = IPFS.get("ipns/2PSet/" + self.hash).decrypt(self.encryptionKey).deserialize() # to a 2PSet
             self.theSet.join(participantState) 
         
        def distributeState():
-           stateHash = IPFS.add(theSet.serialize().encrypt(encryptionKey))
-           IPNS.set("2PSet/" + hash, stateHash)
+           stateHash = IPFS.add(self.theSet.serialize().encrypt(self.encryptionKey))
+           IPNS.set("2PSet/" + self.hash, stateHash)
 
        def add(element): # non-blocking
            self.theSet.add(element)
