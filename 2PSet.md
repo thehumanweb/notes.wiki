@@ -27,29 +27,31 @@ This gives:
 
 Pseudocode:
 
-`class IPFS_2PSet:`
-   `def initNew():`
-      `randomData = randomly generated data of acceptable length`
-      `hash = IPFS.add(randomData)`
-      `encryptionKey = randomly generated key for encryption purposes`
-      `initFromHash(hash, encryptionkey)`
+class IPFS_2PSet:
+   def initNew():
+      randomData = randomly generated data of acceptable length
+      hash = IPFS.add(randomData)
+      encryptionKey = randomly generated key for encryption purposes
+      initFromHash(hash, encryptionkey)
 
-   `def initFromHash(hash, encryptionKey):`
-      `self.theSet = new 2PSet`
-      `IPFS.pin(hash)`
+   def initFromHash(hash, encryptionKey):
+      self.theSet = new 2PSet
+      IPFS.pin(hash)
 
-      `# Need signature too/hash for verifying the state isn't corrupt`
-      `# Optimization: We can also store each add/remove elements in IPFS for avoiding element transfers when we've done same operation too; instead of one big blob we retrieve all the time`
-      `stateHash = IPFS.add(theSet.serialize().encrypt(encryptionKey))`
-      `# We don't have the currrent state, so we just set it to empty`
-      `IPNS.set("2PSet/" + hash, stateHash)`
+      # Need signature too/hash for verifying the state isn't corrupt
+      # Optimisation: We can also store each add/remove elements in IPFS for avoiding element transfers when we've done same operation too; instead of one big blob we retrieve all the time
+      stateHash = IPFS.add(theSet.serialize().encrypt(encryptionKey))
+      # We don't have the currrent state, so we just set it to empty, that's fine, since it's a join operation
+      IPNS.set("2PSet/" + hash, stateHash)
 
-   `def updateFromOthers(): `
-      `participants = IPFS.DHT.findprovs(self.hash) # a list of PeerIDs`
-      `for participant in participants:`
-        `participantState = IPFS.get("ipns/2PSet/" + hash).decrypt(randomKey).deserialize() # to a 2PSet`
-        `self.theSet.join(participantState)`
+   def updateFromOthers():
+      participants = IPFS.DHT.findprovs(self.hash) # a list of PeerIDs
+      for participant in participants:
+        participantState = IPFS.get("ipns/2PSet/" + hash).decrypt(randomKey).deserialize() # to a 2PSet
+        self.theSet.join(participantState)
     
-   `def distributeState():`
-       `stateHash = IPFS.add(theSet.serialize().encrypt(encryptionKey))`
-       `IPNS.set("2PSet/" + hash, stateHash)`
+   def distributeState():
+       stateHash = IPFS.add(theSet.serialize().encrypt(encryptionKey))
+       IPNS.set("2PSet/" + hash, stateHash)
+
+   
