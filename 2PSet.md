@@ -32,6 +32,7 @@ Pseudocode:
     
           # Need signature too/hash for verifying the state isn't corrupt
           # Optimisation: We can also store each add/remove elements in IPFS for avoiding element transfers when we've done same operation too; instead of one big blob we retrieve all the time
+          # in that case we'd be pointing stateHash to the topmost linked list element
           stateHash = IPFS.add(self.theSet.serialize().encrypt(encryptionKey))
           # We don't have the currrent state, so we just set it to empty, that's fine, since it's a join operation
           IPNS.set("2PSet/" + self.hash, stateHash)
@@ -46,4 +47,18 @@ Pseudocode:
            stateHash = IPFS.add(theSet.serialize().encrypt(encryptionKey))
            IPNS.set("2PSet/" + hash, stateHash)
 
+       def add(element): # non-blocking
+           self.theSet.add(element)
+           async self.distributeState()
+    
+       def remove(element): # non-blocking
+           self.theSet.remove(element)
+           async self.distributeState()   
+    
+       def mostRecentState():
+           self.updateFromOthers()
+           return state
+  
+       
+   
    
