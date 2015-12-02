@@ -55,6 +55,7 @@ Pseudocode:
        
 
 **Improvement methods**
+* Store elements individually in IPFS and store state as one-two linked list (adds and removes) in IPFS, not full state to utilize IPFS dedup functionality. 
 * The participants can find each other's Tor hidden service through /ipns/PeerID/2PSet/HASH-participants and decrypting this with SET_KEY
 * Participants are also advised to establish communication with eachother over Tor hidden services as to have instant replication done by sending their modifications to the 2P-set (saving expensive IPNS lookups)
 * Participants can also over Tor hidden services, when all participants are online, garbage collect removed items and concur on a new pre-modifications state, keeping 2P-set footprint/bandwidth at a minimum.
