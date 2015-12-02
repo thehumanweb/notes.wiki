@@ -19,7 +19,7 @@ Pseudocode:
           self.theSet = new 2PSet
           self.encryptionKey = encryptionKey
           self.hash = hash
-          IPFS.pin(hash)
+          IPFS.pin(self.hash)
     
           # Need signature too/hash for verifying the state isn't corrupt
           # Optimisation: We can also store each add/remove elements in IPFS for avoiding element transfers when we've done same operation too; instead of one big blob we retrieve all the time
