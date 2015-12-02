@@ -28,7 +28,6 @@ This gives:
 Pseudocode:
 
 ``
-
 class IPFS_2PSet:
    def init():
       randomData = randomly generated data of acceptable length
