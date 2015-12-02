@@ -6,17 +6,6 @@ Set union is commutative and convergent; hence it is always safe to have simulta
 
 2-phase sets consist of two g-sets: one for adding, and another for removing. To add an element, add it to the add set A. To remove e, add e to the remove set R. An element can only be added once, and only removed once. Elements can only be removed if they are present in the set. Removes take precedence over adds.
 
-**Improvement methods**
-* The participants can find each other's Tor hidden service through /ipns/PeerID/2PSet/HASH-participants and decrypting this with SET_KEY
-* Participants are also advised to establish communication with eachother over Tor hidden services as to have instant replication done by sending their modifications to the 2P-set (saving expensive IPNS lookups)
-* Participants can also over Tor hidden services, when all participants are online, garbage collect removed items and concur on a new pre-modifications state, keeping 2P-set footprint/bandwidth at a minimum.
-
-This gives:
-* Fast, distributed non-synchronised adds to the 2P-set
-* Fast, distributed non-synchronised reads of the 2P-set
-* Fast, distributed non-synchronised removals in the 2P-set
-* Future means to keep the 2P-set footprint/bandwidth usage minimum
-
 Pseudocode:
 
     class IPFS_2PSet:
@@ -60,5 +49,16 @@ Pseudocode:
            return state
   
        
-   
+
+**Improvement methods**
+* The participants can find each other's Tor hidden service through /ipns/PeerID/2PSet/HASH-participants and decrypting this with SET_KEY
+* Participants are also advised to establish communication with eachother over Tor hidden services as to have instant replication done by sending their modifications to the 2P-set (saving expensive IPNS lookups)
+* Participants can also over Tor hidden services, when all participants are online, garbage collect removed items and concur on a new pre-modifications state, keeping 2P-set footprint/bandwidth at a minimum.
+
+This gives:
+* Fast, distributed non-synchronised adds to the 2P-set
+* Fast, distributed non-synchronised reads of the 2P-set
+* Fast, distributed non-synchronised removals in the 2P-set
+* Future means to keep the 2P-set footprint/bandwidth usage minimum
+
    
