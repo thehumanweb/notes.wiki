@@ -22,5 +22,5 @@ Set union is commutative and convergent; hence it is always safe to have simulta
 This gives:
 * Fast, distributed non-synchronised adds to the 2P-set
 * Fast, distributed non-synchronised reads of the 2P-set
-* Fast, distributed non-synchronised removals in the set
-* Means to keep the 2P-set footprint/bandwidth usage minimum
+* Fast, distributed non-synchronised removals in the 2P-set
+* Future means to keep the 2P-set footprint/bandwidth usage minimum
