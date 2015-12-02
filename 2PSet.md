@@ -27,7 +27,7 @@ This gives:
 
 Pseudocode:
 
-`
+``
 
 class IPFS_2PSet:
    def init():
@@ -65,4 +65,4 @@ def commitState(theSet
 
 
 
-`
+``
