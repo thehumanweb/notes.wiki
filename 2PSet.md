@@ -46,10 +46,12 @@ Pseudocode:
            self.theSet.remove(element)
            async self.distributeState()   
     
-       def mostRecentState():
+       def currentState():
            self.updateFromOthers()
            return state
-  
+      
+       def mostRecentlyUpdatedState():
+           return state
        
 
 **Improvement methods**
