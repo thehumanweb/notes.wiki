@@ -1,7 +1,7 @@
 A digital self is:
 * An abstract concept of all the data you have created/stored or gotten shared with you
 * It contains all the (unnamed) data objects, their types (ideally with description of how to read the object), optional encryption type and passphrase/key to use to read the data (example: you rarely name your mobile phone photos when taking them)
-* It contains non-unique names/tags for data objects (but you may tag them later)
+* It contains non-unique names/tags for data objects (initially unnamed but you may tag them later)
 * Decentralized (you can access it and it's data from anywhere)
 * Create-able (create a whole new digital self without any ties)
 * Fragmentable (give only access to part of it)
