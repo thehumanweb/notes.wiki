@@ -30,7 +30,7 @@ Pseudocode:
           participants = IPFS.DHT.findprovs(self.hash) # a list of PeerIDs
           for participant in participants:
             participantState = IPFS.get("ipns/2PSet/" + hash).decrypt(randomKey).deserialize() # to a 2PSet
-            self.theSet.join(participantState)
+            self.theSet.join(participantState) 
         
        def distributeState():
            stateHash = IPFS.add(theSet.serialize().encrypt(encryptionKey))
