@@ -48,10 +48,10 @@ Pseudocode:
     
        def currentState():
            self.updateFromOthers()
-           return state
+           return self.theSet
       
        def mostRecentlyUpdatedState():
-           return state
+           return self.theSet
        
 
 **Improvement methods**
