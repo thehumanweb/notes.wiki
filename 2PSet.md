@@ -69,10 +69,10 @@ This gives:
 **Variant: Moderated/Read-only 2P-set**
 
 * Moderator generates a private/public key pair and stores the public key in IPFS
-* A <hash>_proposed object is stored in IPFS
+* A HASH_proposed object is stored in IPFS
 * Participants are given the hash, the location of the public key
 * The moderator stores his changes encrypted with his private key, which can be decrypted with the public key
-* Non-moderator stores his changes encrypted with the public key and keeps a local copy of his changes; and publishes <hash>_proposed in his IPNS and pins <hash>_proposed object.
-* The state of the 2P-set is established by the union of the individual change sets (not with suffix _proposed) being decrypted with public key of the moderator ; hence only the change sets approved by the moderator becomes the state.
-* The moderator can see any proposed changes by searching for <hash>_proposed and merge them into the set by decrypting the changes with his private key and merging, publishing state.
+* Non-moderator stores his changes encrypted with the public key and keeps a local copy of his changes; and publishes <hash>_proposed in his IPNS and pins HASH_proposed object.
+* The state of the 2P-set is established by the union of the individual change sets (published through HASH-IPNS) being decrypted with public key of the moderator ; hence only the change sets approved by the moderator becomes the state.
+* The moderator can see any proposed changes by searching for HASH_proposed and merge them into the set by decrypting the changes with his private key and merging, publishing state.
 
