@@ -20,7 +20,7 @@ A digital self is a [[2PSet]] consisting of protobuf-serialized messages on form
             string ipfshash = 1;
             string objecttype = 2; // objecttype = "2pset" can point to another 2PSet (a-la a directory, or index)
             string encryptiontype = 3;
-            string passphrase = 4;
+            bytes passphrase = 4;
         }
         message IPFSObjectName
         {
@@ -31,7 +31,7 @@ A digital self is a [[2PSet]] consisting of protobuf-serialized messages on form
             IPFSObject object = 1;
             IPFSObjectName name = 2;
         }
-        string uuid = 4;
+        bytes uuid = 4;
     }
 
 This setup enables us to add, remove and re-add participants, ipfs objects, names for objects due to the UUID element - we can re-add an element by generating a new UUID; despite the limitations of 2P-Set, as it's actually a new element.
