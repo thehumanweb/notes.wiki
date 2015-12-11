@@ -18,26 +18,17 @@ A digital self is a [[2PSet]] consisting of protobuf-serialized messages on form
         {
             string ipfshash = 1;
             string objecttype = 2; // objecttype = "2pset" can point to another 2PSet (a-la a directory, or index)
-            string encryptiontype = 3
-            string passphrase = 4
+            string encryptiontype = 3;
+            string passphrase = 4;
         }
         message IPFSObjectName
         {
            string ipfshash = 1;
            string name = 2;
         }
-        message Participant 
-        {
-            oneof test_oneof {
-                    // this is a bit shit
-                  string ipns_peerid = 1;
-                  string tor_hiddenservice = 2;
-            } 
-        }
         oneof test_oneof {
             IPFSObject object = 1;
             IPFSObjectName name = 2;
-            Participant participant = 3;
         }
         string uuid = 4;
     }
