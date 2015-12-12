@@ -24,9 +24,9 @@ A digital self is a [[2PSet]] consisting of protobuf-serialized messages on form
             string encryptiontype = 3;
             bytes passphrase = 4;
         }
-        message IPFSObjectName
+        message DigitalSelfElementName
         {
-           string ipfshash = 1;
+           string uuid = 1;
            string name = 2;
         }
         oneof test_oneof {
@@ -37,3 +37,9 @@ A digital self is a [[2PSet]] consisting of protobuf-serialized messages on form
     }
 
 This setup enables us to add, remove and re-add participants, ipfs objects, names for objects due to the UUID element - we can re-add an element by generating a new UUID; despite the limitations of 2P-Set, as it's actually a new element.
+
+string addIPFSObject(string ipfshash, string objecttype, string encryptiontype, byte[] passphrase) // returns uuid to element
+string addElementName(string uuid, string name) // returns uuid
+DigitalSelfElement getElementFromUUID(string uuid)
+list<string> getUUIDsReferredToByName(string name) // strings are uuids
+void removeElement(uuid)
