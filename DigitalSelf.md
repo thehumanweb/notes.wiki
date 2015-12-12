@@ -33,13 +33,18 @@ A digital self is a [[2PSet]] consisting of protobuf-serialized messages on form
             IPFSObject object = 1;
             IPFSObjectName name = 2;
         }
-        bytes uuid = 4;
+        string uuid = 4; // Textual form like 123e4567-e89b-12d3-a456-426655440000, for COW-optimized access
     }
 
 This setup enables us to add, remove and re-add participants, ipfs objects, names for objects due to the UUID element - we can re-add an element by generating a new UUID; despite the limitations of 2P-Set, as it's actually a new element.
-
+    
+    string storeIPFSObject(string objecttype, string encryptiontype, byte[] data) // handy wrapper; returns uuid to element
     string addIPFSObject(string ipfshash, string objecttype, string encryptiontype, byte[] passphrase) // returns uuid to element
-    string addElementName(string uuid, string name) // returns uuid
+    string addElementName(string uuid, string name) // returns uuid for new element
     DigitalSelfElement getElementFromUUID(string uuid)
     list<string> getUUIDsReferredToByName(string name) // strings are uuids
+    // probably also some variant that gives an iterator instead; if we can support that given how rapi
     void removeElement(uuid)
+
+In the C++ side representation we can then store the 2Pset as a hash map uuid -> digitalselfelement for faster access.
+
