@@ -44,7 +44,7 @@ This setup enables us to add, remove and re-add participants, ipfs objects, name
     DigitalSelfElement getElementFromUUID(string uuid)
     list<string> getUUIDsReferredToByName(string name) // strings are uuids
     // probably also some variant that gives an iterator instead; if we can support that given how rapi
-    void removeElement(uuid)
+    void removeElement(string uuid)
 
     and to Teme side (this has a dself context)
 
@@ -54,7 +54,8 @@ This setup enables us to add, remove and re-add participants, ipfs objects, name
     bool isIPFSObject(string uuid)
     string getObjectTypeOfIPFSObject(string uuid)
     string storeIPFSObject(string objecttype, encryptiontype, byte[] data)
-        
+    void removeElement(string uuid)
+    
     as well as /dself/<uuid> for file access , or optionally /dself/<uuid of a nested d-self>/<uuid>
 
 In the C++ side representation we can then store the 2Pset as a hash map uuid -> digitalselfelement for faster access.
