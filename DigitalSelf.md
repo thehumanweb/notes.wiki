@@ -11,6 +11,8 @@ A digital self is:
 * Tangible enough for factual code to interface with it through standard means
 
 A digital self is a [[2PSet]] consisting of protobuf-serialized messages on form of:
+    
+    
     syntax = "proto3";
     
     message DigitalSelfElement
