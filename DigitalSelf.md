@@ -54,7 +54,7 @@ This setup enables us to add, remove and re-add participants, ipfs objects, name
     bool isIPFSObject(string uuid)
     string getObjectTypeOfIPFSObject(string uuid)
     string storeIPFSObject(string objecttype, encryptiontype, byte[] data)
-    byte[] getIPFSObject(string uuid)
+    byte[] getIPFSObjectData(string uuid)
     void removeElement(string uuid)
 
     as well as /dself/<uuid> for file access , or optionally /dself/<uuid of a nested d-self>/<uuid>
