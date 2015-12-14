@@ -34,4 +34,4 @@ distributed to other percentages.
 
 Totalling 100%
 
-You are only ever able to pull out as much from your receiver VAT account as you have spent; in order to incentivise keeping on using the device.
+You are only ever able to pull out as much from your receiver VAT account as you have done transactions and sent VAT amounts to; in order to incentivise keeping on using the system.
