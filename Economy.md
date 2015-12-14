@@ -35,3 +35,5 @@ distributed to other percentages.
 Totalling 100%
 
 You are only ever able to pull out as much from your receiver VAT account as you have done transactions and sent VAT amounts to; in order to incentivise keeping on using the system.
+
+Unclaimed VAT receiver funds (over 12 months stale) will be automatically distributed along with the sender choices registered. If no sender choices are registered; it will go to the Human Web project.
