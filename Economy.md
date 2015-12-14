@@ -26,7 +26,7 @@ The transaction sender choices default (but are adjustable by the user, even to 
 * Y% to support nearby Human Web meetups (distributed by the Human Web meetup teme)
 * Z% to the hardware manufacturer of the device
 * A% to the brand of the device
-* B% to the person or chain that sold you the device
+* B% to the person or company that sold you the device
 * C% to the first, second, third claimed referrer of the logged in digital self. If there are no referees, the % gets 
 distributed to other percentages.
 * D% to the teme makers of the most used temes by the logged in digital self. 
