@@ -28,7 +28,7 @@ The transaction sender choices default (but are adjustable by the user) to the f
 * A% to the brand of the device
 * B% to the person or chain that sold you the device
 * C% to the first, second, third claimed referrer of the logged in digital self. If there are no referees, the % gets 
-distributed 
+distributed to other percentages.
 * D% to the teme makers of the most used temes by the logged in digital self. 
 * E% to own selected (charities, local support, etc)
 
