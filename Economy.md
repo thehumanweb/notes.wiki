@@ -16,7 +16,7 @@ Ways to accomplish this:
 
 ***
 
-Configurable VAT: On every monetary transaction done on a piece of hardware, a "Value Added Tax" (default 2.5%, but adjustable, even to 0%) is added to the amount.
+Configurable "VAT": On every monetary transaction done on a piece of hardware, a "Value Added Tax" (default 2.5%, but adjustable, even to 0%) is added to the amount.
 
 That VAT amount is not sent to the receiver as in traditional VAT, but is sent to a decentralized Ethereum smart contract that will divide it along with previously registered transaction sender choices to VAT receivers on a percentage basis.
 
