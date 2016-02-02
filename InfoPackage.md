@@ -38,6 +38,7 @@ The Human Web project seeks to empower everybody with the ability to:
 * Article: A practical intelligence amplification hack that really works - https://www.turnkeylinux.org/blog/practical-intelligence-amplification (your mind can process speech at much higher rates than anybody can speak it)
 * Chrome extension: Video speed controller, https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk?hl=en
 * Chrome extension: Sprint Reader, https://chrome.google.com/webstore/detail/sprint-reader-speed-readi/kejhpkmainjkpiablnfdppneidnkhdif?hl=en
+* Wiki: Mentat wiki - http://www.ludism.org/mentat
 
 # Topic: Better ways to program and visualize
 * Talk: Inventing on Principle, by Bret Victor - https://www.youtube.com/watch?v=EGqwXt90ZqA
@@ -47,6 +48,7 @@ The Human Web project seeks to empower everybody with the ability to:
 
 # Topic: Messaging as the next UX
 * Article: 2016 will be the year of conversational commerce by Chris Messina - https://medium.com/@chrismessina/2016-will-be-the-year-of-conversational-commerce-1586e85e3991
+* Article: Contextual Runtimes - http://avc.com/2015/12/contextual-runtimes/
 
 # Topic: Society
 * Article: Liquid Democracy: True Democracy for the 21st Century, by Dominik Schiener - https://medium.com/@DomSchiener/liquid-democracy-true-democracy-for-the-21st-century-7c66f5e53b6f
@@ -86,3 +88,5 @@ The Human Web project seeks to empower everybody with the ability to:
 * Boogieboard Sync (~100 USD): http://www.myboogieboard.com/ewriters/sync
 * Bone conduction headset: http://aftershokz.com/
 * NAM microphone: https://www.youtube.com/watch?v=I5dVILReCHQ
+* Biowatch: http://biowatch.ch/ (vein reader)
+* Magic mirror: http://hackaday.com/2015/12/30/magic-mirror-on-the-wall-is-pi-or-esp-fairest-of-all
