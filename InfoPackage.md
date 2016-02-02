@@ -24,6 +24,10 @@ The Human Web project seeks to empower everybody with the ability to:
 * Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
 * Talk: IPFS and the Permanent Web by Juan Benet, https://www.youtube.com/watch?v=HUVmypx9HGI
 * Talk: IPFS @ Ethereum Devcon1 by Juan Benet, https://www.youtube.com/watch?v=ewpIi1y_KDc
+* Paper: A comprehensive study of Convergent and Commutative Replicated Data Types - https://hal.inria.fr/inria-00555588/document
+
+# Topic: VR and productivty
+* Video: VR Interface Design Pre-Visualisation Methods - https://www.youtube.com/watch?v=id86HeV-Vb8
 
 # Topic: Post-humanism
 * Book: Accelerando, by Charles Stross - http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html
