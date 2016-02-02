@@ -19,6 +19,16 @@ The Human Web project seeks to empower everybody with the ability to:
 * Protobuf-qml - https://github.com/nsuke/protobuf-qml
 * Conflict-free replicated data types - https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type
 
+# Hashes
+
+Hashes is the intended first offering from The Human Web project and would be available for Windows, MacOS X, Linux, SailfishOS, Ubuntu Phone, Android and iOS.
+
+The app provides a human being with the ability to easily create and participate in 'hashes' - spaces for hashing out problems or ideas, personal or shared between two or more people, which is decentralized and secured with strong encryption methods and protocols.
+
+When participating in a hash, the participants apply smart actions from their personal inventory to further explore or solve the current state of the hash, receiving live feedback from other participants on if it helps exploring the problem or idea. Smart actions done by others can be imitated, modified, shared and repurposed, which let them spread and evolve virally like practices and ideas.
+
+Hashes can contain more complex functionality such as including cryptocurrency wallets, smart contracts, etc. which make hashing out a powerful means to deal with any problem or explore any idea.
+
 # Topic: The technologies we use:
 * Talk: Ethereum for Dummies by Dr. Gavin Wood - https://www.youtube.com/watch?v=U_LK0t_qaPo
 * Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
