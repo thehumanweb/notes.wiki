@@ -10,17 +10,6 @@ The Human Web project seeks to empower everybody with the ability to:
 
 This is a info-package to help understand/explore the topics behind The Human Web. Join us on #thehumanweb on irc.freenode.net (http://webchat.freenode.net/?channels=thehumanweb for web client)
 
-# Technologies in use
-
-* IPFS - http://ipfs.io
-* Qt/QML - http://www.qt.io/
-* Ethereum - https://www.ethereum.org/
-* Tor & Tor hidden services - https://www.torproject.org/docs/hidden-services.html.en
-* gRPC - http://www.grpc.io/
-* Protocol buffers - https://developers.google.com/protocol-buffers/
-* Protobuf-qml - https://github.com/nsuke/protobuf-qml
-* Conflict-free replicated data types - https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type
-
 # Hashes
 
 Hashes is the intended first offering from The Human Web project and would be available for Windows, MacOS X, Linux, SailfishOS, Ubuntu Phone, Android and iOS.
@@ -32,11 +21,19 @@ When participating in a hash, the participants apply smart actions from their pe
 Hashes can contain more complex functionality such as including cryptocurrency wallets, smart contracts, etc. which make hashing out a powerful means to deal with any problem or explore any idea.
 
 # Topic: The technologies we use:
-* Talk: Ethereum for Dummies by Dr. Gavin Wood - https://www.youtube.com/watch?v=U_LK0t_qaPo
-* Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
-* Talk: IPFS and the Permanent Web by Juan Benet, https://www.youtube.com/watch?v=HUVmypx9HGI
-* Talk: IPFS @ Ethereum Devcon1 by Juan Benet, https://www.youtube.com/watch?v=ewpIi1y_KDc
-* Paper: A comprehensive study of Convergent and Commutative Replicated Data Types - https://hal.inria.fr/inria-00555588/document
+* IPFS - http://ipfs.io
+    * Talk: IPFS and the Permanent Web by Juan Benet, https://www.youtube.com/watch?v=HUVmypx9HGI
+    * Talk: IPFS @ Ethereum Devcon1 by Juan Benet, https://www.youtube.com/watch?v=ewpIi1y_KDc
+* Ethereum - https://www.ethereum.org/
+    * Talk: Ethereum for Dummies by Dr. Gavin Wood - https://www.youtube.com/watch?v=U_LK0t_qaPo
+* Tor & Tor hidden services - https://www.torproject.org/docs/hidden-services.html.en
+    * Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
+* Conflict-free replicated data types - https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type
+    * Paper: A comprehensive study of Convergent and Commutative Replicated Data Types - https://hal.inria.fr/inria-00555588/document
+* gRPC - http://www.grpc.io/
+* Protocol buffers - https://developers.google.com/protocol-buffers/#
+* Qt/QML - http://www.qt.io/
+* Protobuf-qml - https://github.com/nsuke/protobuf-qml
 
 # Glossary
 
