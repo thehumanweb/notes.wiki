@@ -26,9 +26,6 @@ The Human Web project seeks to empower everybody with the ability to:
 * Talk: IPFS @ Ethereum Devcon1 by Juan Benet, https://www.youtube.com/watch?v=ewpIi1y_KDc
 * Paper: A comprehensive study of Convergent and Commutative Replicated Data Types - https://hal.inria.fr/inria-00555588/document
 
-# Topic: VR and productivty
-* Video: VR Interface Design Pre-Visualisation Methods - https://www.youtube.com/watch?v=id86HeV-Vb8
-
 # Topic: Post-humanism
 * Book: Accelerando, by Charles Stross - http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html
 
@@ -49,6 +46,7 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Messaging as the next UX
 * Article: 2016 will be the year of conversational commerce by Chris Messina - https://medium.com/@chrismessina/2016-will-be-the-year-of-conversational-commerce-1586e85e3991
 * Article: Contextual Runtimes - http://avc.com/2015/12/contextual-runtimes/
+* Article: When One App Rules Them All: The Case of WeChat and Mobile in China - http://a16z.com/2015/08/06/wechat-china-mobile-first/
 
 # Topic: Society
 * Article: Liquid Democracy: True Democracy for the 21st Century, by Dominik Schiener - https://medium.com/@DomSchiener/liquid-democracy-true-democracy-for-the-21st-century-7c66f5e53b6f
@@ -83,6 +81,9 @@ The Human Web project seeks to empower everybody with the ability to:
 
 # Topic: Linking with existing identities
 * App: NFC passport reader - https://play.google.com/store/apps/details?id=nl.innovalor.nfciddocshowcase&hl=en
+
+# Topic: VR and productivty
+* Video: VR Interface Design Pre-Visualisation Methods - https://www.youtube.com/watch?v=id86HeV-Vb8
 
 # Cool gadgets
 * Boogieboard Sync (~100 USD): http://www.myboogieboard.com/ewriters/sync
