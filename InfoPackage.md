@@ -44,7 +44,8 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Identity
 * Article: Tell me who you are, by Vinay Gupta - https://medium.com/@ConsenSys/tell-me-who-you-are-258268bf3180
 
-
+# Topic: Work
+* Article: Redefining work - Esko Kilpi - https://medium.com/@EskoKilpi/redefining-work-447bff8a6547
 
 # Topic: The extended mind
 * Paper: The Extended Mind by Andy Clark & David J. Chalmers - http://consc.net/papers/extended.html
