@@ -27,6 +27,9 @@ The Human Web project seeks to empower everybody with the ability to:
 * Paper: The Extended Mind by Andy Clark & David J. Chalmers - http://consc.net/papers/extended.html
 * Talk: Is your phone part of your mind? by David Chalmers - https://www.youtube.com/watch?v=ksasPjrYFTg
 
+# Topic: Privacy
+* Video: A message from George Orwell, to everyone on the Internet - https://www.youtube.com/watch?v=c4EEa0HAqzQ
+
 # Topic: Memes and temes
 
 * Talk: Memes and "temes", by Susan Blackmore - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
