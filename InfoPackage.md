@@ -41,6 +41,9 @@ The Human Web project seeks to empower everybody with the ability to:
 * Talk: The future of programming, by Bret Victor - https://www.youtube.com/watch?v=IGMiCo2Ntsc
 * Talk: Seeing Spaces, by Bret Victor - https://www.youtube.com/watch?v=klTjiXjqHrQ
 
+# Topic: Decentralization
+* Talk: Decentralise Everything by Aral Barkan - https://www.youtube.com/watch?v=ctVOEeowc9U
+
 # Topic: Identity
 * Article: Tell me who you are, by Vinay Gupta - https://medium.com/@ConsenSys/tell-me-who-you-are-258268bf3180
 
@@ -65,4 +68,3 @@ The Human Web project seeks to empower everybody with the ability to:
 # Cool gadgets
 * Boogieboard Sync (~100 USD): http://www.myboogieboard.com/ewriters/sync
 * Bone conduction headset: http://aftershokz.com/
-
