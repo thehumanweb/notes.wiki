@@ -8,7 +8,7 @@ The Human Web project seeks to empower everybody with the ability to:
 * Evolve and share their user experiences with others
 * Do all of the above without having to be tied to any middlemen
 
-This is a info-package to help understand/explore the topics behind The Human Web.
+This is a info-package to help understand/explore the topics behind The Human Web. Join us on #thehumanweb on irc.freenode.net (http://webchat.freenode.net/?channels=thehumanweb for web client)
 
 # Technologies in use
 
