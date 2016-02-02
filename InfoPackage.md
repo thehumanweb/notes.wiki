@@ -10,5 +10,5 @@ The Human Web project seeks to empower everybody with the ability to:
 
 # Topic: Memes and temes
 
-Talk: Susan Blackmore, Memes and "temes" - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
-Book: Susan Blackmore, The Meme Machine - http://www.amazon.com/Meme-Machine-Popular-Science-ebook/dp/B00814M2BW/
+* Talk: Susan Blackmore, Memes and "temes" - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
+* Book: Susan Blackmore, The Meme Machine - http://www.amazon.com/Meme-Machine-Popular-Science-ebook/dp/B00814M2BW/
