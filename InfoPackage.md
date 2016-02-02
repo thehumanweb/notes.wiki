@@ -19,6 +19,12 @@ The Human Web project seeks to empower everybody with the ability to:
 * Protobuf-qml - https://github.com/nsuke/protobuf-qml
 * Conflict-free replicated data types - https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type
 
+# Topic: The technologies we use:
+* Talk: Ethereum for Dummies by Dr. Gavin Wood - https://www.youtube.com/watch?v=U_LK0t_qaPo
+* Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
+* Talk: IPFS and the Permanent Web by Juan Benet, https://www.youtube.com/watch?v=HUVmypx9HGI
+* Talk: IPFS @ Ethereum Devcon1 by Juan Benet, https://www.youtube.com/watch?v=ewpIi1y_KDc
+
 # Topic: Post-humanism
 * Book: Accelerando, by Charles Stross - http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html
 
@@ -47,9 +53,6 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Privacy
 * Video: A message from George Orwell, to everyone on the Internet - https://www.youtube.com/watch?v=c4EEa0HAqzQ
 
-# Topic: The technologies we use:
-* Talk: Ethereum for Dummies by Dr. Gavin Wood - https://www.youtube.com/watch?v=U_LK0t_qaPo
-* Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
 
 # Topic: Memes and temes
 * Talk: Memes and "temes", by Susan Blackmore - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
