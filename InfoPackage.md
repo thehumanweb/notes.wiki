@@ -30,6 +30,9 @@ The Human Web project seeks to empower everybody with the ability to:
 * Paper: The Extended Mind by Andy Clark & David J. Chalmers - http://consc.net/papers/extended.html
 * Talk: Is your phone part of your mind? by David Chalmers - https://www.youtube.com/watch?v=ksasPjrYFTg
 
+# Topic: Education
+* Talk: Rethinking CS Education by Alan Kay - https://www.youtube.com/watch?v=N9c7_8Gp7gI
+
 # Topic: Privacy
 * Video: A message from George Orwell, to everyone on the Internet - https://www.youtube.com/watch?v=c4EEa0HAqzQ
 
