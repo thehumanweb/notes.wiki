@@ -19,6 +19,9 @@ The Human Web project seeks to empower everybody with the ability to:
 * Protobuf-qml - https://github.com/nsuke/protobuf-qml
 * Conflict-free replicated data types - https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type
 
+# Topic: Augmenting human intellect
+* Paper: Augmenting human intellect: a conceptual framework, by By Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
+
 # Topic: The extended mind
 * Paper: The Extended Mind by Andy Clark & David J. Chalmers - http://consc.net/papers/extended.html
 * Talk: Is your phone part of your mind? by David Chalmers - https://www.youtube.com/watch?v=ksasPjrYFTg
