@@ -30,7 +30,8 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Privacy
 * Video: A message from George Orwell, to everyone on the Internet - https://www.youtube.com/watch?v=c4EEa0HAqzQ
 
+# Technology: Tor
+* Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
 # Topic: Memes and temes
-
 * Talk: Memes and "temes", by Susan Blackmore - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
 * Book: The Meme Machine, by Susan Blackmore - http://www.amazon.com/Meme-Machine-Popular-Science-ebook/dp/B00814M2BW/
