@@ -72,6 +72,9 @@ The Human Web project seeks to empower everybody with the ability to:
 * Talk: Memes and "temes", by Susan Blackmore - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
 * Book: The Meme Machine, by Susan Blackmore - http://www.amazon.com/Meme-Machine-Popular-Science-ebook/dp/B00814M2BW/
 
+# Topic: Linking with existing identities
+* App: NFC passport reader - https://play.google.com/store/apps/details?id=nl.innovalor.nfciddocshowcase&hl=en
+
 # Cool gadgets
 * Boogieboard Sync (~100 USD): http://www.myboogieboard.com/ewriters/sync
 * Bone conduction headset: http://aftershokz.com/
