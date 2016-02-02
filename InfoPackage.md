@@ -68,6 +68,8 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Privacy
 * Video: A message from George Orwell, to everyone on the Internet - https://www.youtube.com/watch?v=c4EEa0HAqzQ
 
+# Topic: 3D audio
+* Video: Rapture3D HRTF Demo - https://www.youtube.com/watch?v=KKkI0W0_2Qg (listen with headphones)
 
 # Topic: Memes and temes
 * Talk: Memes and "temes", by Susan Blackmore - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
