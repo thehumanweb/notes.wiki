@@ -8,6 +8,8 @@ The Human Web project seeks to empower everybody with the ability to:
 * Evolve and share their user experiences with others
 * Do all of the above without having to be tied to any middlemen
 
+This is a info-package to help understand/explore the topics behind The Human Web.
+
 # Technologies in use
 
 * IPFS - http://ipfs.io
