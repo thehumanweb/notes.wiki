@@ -55,6 +55,7 @@ The Human Web project seeks to empower everybody with the ability to:
 
 # Topic: Work
 * Article: Redefining work - Esko Kilpi - https://medium.com/@EskoKilpi/redefining-work-447bff8a6547
+* Article: Rise of the supertemp - https://hbr.org/2012/05/the-rise-of-the-supertemp
 
 # Topic: The extended mind
 * Paper: The Extended Mind by Andy Clark & David J. Chalmers - http://consc.net/papers/extended.html
