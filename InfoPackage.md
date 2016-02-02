@@ -22,12 +22,20 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Post-humanism
 * Book: Accelerando, by Charles Stross - http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html
 
+# Topic: Augmenting/amplifying human intellect
+* Paper: Augmenting human intellect: a conceptual framework, by Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
+* Video: The Mother of All Demos, presented by Douglas Engelbart (1968) - https://www.youtube.com/watch?v=yJDv-zdhzMY
+
+# Topic: Better ways to program and visualize
+* Talk: Inventing on Principle, by Bret Victor - https://www.youtube.com/watch?v=EGqwXt90ZqA
+* Talk: The Humane Representation of Thought, by Bret Victor - https://www.youtube.com/watch?v=agOdP2Bmieg
+* Talk: The future of programming, by Bret Victor - https://www.youtube.com/watch?v=IGMiCo2Ntsc
+* Talk: Seeing Spaces, by Bret Victor - https://www.youtube.com/watch?v=klTjiXjqHrQ
+
 # Topic: Identity
 * Article: Tell me who you are, by Vinay Gupta - https://medium.com/@ConsenSys/tell-me-who-you-are-258268bf3180
 
-# Topic: Augmenting human intellect
-* Paper: Augmenting human intellect: a conceptual framework, by Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
-* Video: The Mother of All Demos, presented by Douglas Engelbart (1968) - https://www.youtube.com/watch?v=yJDv-zdhzMY
+
 
 # Topic: The extended mind
 * Paper: The Extended Mind by Andy Clark & David J. Chalmers - http://consc.net/papers/extended.html
@@ -39,7 +47,8 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Privacy
 * Video: A message from George Orwell, to everyone on the Internet - https://www.youtube.com/watch?v=c4EEa0HAqzQ
 
-# Technology: Tor
+# Topic: The technologies we use:
+* Talk: Ethereum for Dummies by Dr. Gavin Wood - https://www.youtube.com/watch?v=U_LK0t_qaPo
 * Talk: Tor onion services: more useful than you think - https://media.ccc.de/v/32c3-7322-tor_onion_services_more_useful_than_you_think#video
 
 # Topic: Memes and temes
