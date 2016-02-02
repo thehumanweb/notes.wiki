@@ -38,6 +38,8 @@ Hashes can contain more complex functionality such as including cryptocurrency w
 * Talk: IPFS @ Ethereum Devcon1 by Juan Benet, https://www.youtube.com/watch?v=ewpIi1y_KDc
 * Paper: A comprehensive study of Convergent and Commutative Replicated Data Types - https://hal.inria.fr/inria-00555588/document
 
+# Glossary
+
 # Topic: Post-humanism
 * Book: Accelerando, by Charles Stross - http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html
 
