@@ -22,6 +22,9 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Post-humanism
 * Book: Accelerando, by Charles Stross - http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html
 
+# Topic: Identity
+* Article: Tell me who you are, by Vinay Gupta - https://medium.com/@ConsenSys/tell-me-who-you-are-258268bf3180
+
 # Topic: Augmenting human intellect
 * Paper: Augmenting human intellect: a conceptual framework, by Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
 * Video: The Mother of All Demos, presented by Douglas Engelbart (1968) - https://www.youtube.com/watch?v=yJDv-zdhzMY
