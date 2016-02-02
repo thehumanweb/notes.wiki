@@ -31,6 +31,9 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Augmenting/amplifying human intellect
 * Paper: Augmenting human intellect: a conceptual framework, by Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
 * Video: The Mother of All Demos, presented by Douglas Engelbart (1968) - https://www.youtube.com/watch?v=yJDv-zdhzMY
+* Article: A practical intelligence amplification hack that really works - https://www.turnkeylinux.org/blog/practical-intelligence-amplification (your mind can process speech at much higher rates than anybody can speak it)
+* Chrome extension: Video speed controller, https://chrome.google.com/webstore/detail/video-speed-controller/nffaoalbilbmmfgbnbgppjihopabppdk?hl=en
+* Chrome extension: Sprint Reader, https://chrome.google.com/webstore/detail/sprint-reader-speed-readi/kejhpkmainjkpiablnfdppneidnkhdif?hl=en
 
 # Topic: Better ways to program and visualize
 * Talk: Inventing on Principle, by Bret Victor - https://www.youtube.com/watch?v=EGqwXt90ZqA
