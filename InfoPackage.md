@@ -20,7 +20,8 @@ The Human Web project seeks to empower everybody with the ability to:
 * Conflict-free replicated data types - https://en.wikipedia.org/wiki/Conflict-free_replicated_data_type
 
 # Topic: Augmenting human intellect
-* Paper: Augmenting human intellect: a conceptual framework, by By Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
+* Paper: Augmenting human intellect: a conceptual framework, by Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
+* Video: The Mother of All Demos, presented by Douglas Engelbart (1968) - https://www.youtube.com/watch?v=yJDv-zdhzMY
 
 # Topic: The extended mind
 * Paper: The Extended Mind by Andy Clark & David J. Chalmers - http://consc.net/papers/extended.html
