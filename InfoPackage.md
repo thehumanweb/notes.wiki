@@ -36,3 +36,6 @@ The Human Web project seeks to empower everybody with the ability to:
 # Topic: Memes and temes
 * Talk: Memes and "temes", by Susan Blackmore - https://www.youtube.com/watch?v=fQ_9-Qx5Hz4
 * Book: The Meme Machine, by Susan Blackmore - http://www.amazon.com/Meme-Machine-Popular-Science-ebook/dp/B00814M2BW/
+
+# Cool gadgets
+* Boogieboard Sync (~100 USD): http://www.myboogieboard.com/ewriters/sync
