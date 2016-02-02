@@ -64,3 +64,5 @@ The Human Web project seeks to empower everybody with the ability to:
 
 # Cool gadgets
 * Boogieboard Sync (~100 USD): http://www.myboogieboard.com/ewriters/sync
+* Bone conduction headset: http://aftershokz.com/
+
