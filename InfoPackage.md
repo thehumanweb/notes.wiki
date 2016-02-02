@@ -41,6 +41,9 @@ The Human Web project seeks to empower everybody with the ability to:
 * Talk: The future of programming, by Bret Victor - https://www.youtube.com/watch?v=IGMiCo2Ntsc
 * Talk: Seeing Spaces, by Bret Victor - https://www.youtube.com/watch?v=klTjiXjqHrQ
 
+# Topic: Society
+* Article: Liquid Democracy: True Democracy for the 21st Century, by Dominik Schiener - https://medium.com/@DomSchiener/liquid-democracy-true-democracy-for-the-21st-century-7c66f5e53b6f
+
 # Topic: Decentralization
 * Talk: Decentralise Everything by Aral Barkan - https://www.youtube.com/watch?v=ctVOEeowc9U
 
