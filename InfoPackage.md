@@ -58,6 +58,7 @@ Hashes can contain more complex functionality such as including cryptocurrency w
 * Article: 2016 will be the year of conversational commerce by Chris Messina - https://medium.com/@chrismessina/2016-will-be-the-year-of-conversational-commerce-1586e85e3991
 * Article: Contextual Runtimes - http://avc.com/2015/12/contextual-runtimes/
 * Article: When One App Rules Them All: The Case of WeChat and Mobile in China - http://a16z.com/2015/08/06/wechat-china-mobile-first/
+* Article: Exploring the Just-in-Time Social Web , http://www.lukew.com/ff/entry.asp?1958
 
 # Topic: Society
 * Article: Liquid Democracy: True Democracy for the 21st Century, by Dominik Schiener - https://medium.com/@DomSchiener/liquid-democracy-true-democracy-for-the-21st-century-7c66f5e53b6f
