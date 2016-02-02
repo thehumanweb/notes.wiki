@@ -56,6 +56,7 @@ The Human Web project seeks to empower everybody with the ability to:
 
 # Topic: Education
 * Talk: Rethinking CS Education by Alan Kay - https://www.youtube.com/watch?v=N9c7_8Gp7gI
+* Book: How Children Learn by John Holt - http://www.amazon.com/Children-Learn-Classics-Child-Development/dp/0201484048
 
 # Topic: Privacy
 * Video: A message from George Orwell, to everyone on the Internet - https://www.youtube.com/watch?v=c4EEa0HAqzQ
