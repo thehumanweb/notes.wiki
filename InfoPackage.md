@@ -65,6 +65,7 @@ Hashes can contain more complex functionality such as including cryptocurrency w
 
 # Topic: Decentralization
 * Talk: Decentralise Everything by Aral Barkan - https://www.youtube.com/watch?v=ctVOEeowc9U
+* Article: GnuNameSystem as alternative to DNS - http://tools.ietf.org/search/draft-grothoff-iesg-special-use-p2p-names-01
 
 # Topic: Identity
 * Article: Tell me who you are, by Vinay Gupta - https://medium.com/@ConsenSys/tell-me-who-you-are-258268bf3180
