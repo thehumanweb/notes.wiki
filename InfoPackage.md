@@ -39,6 +39,8 @@ Hashes can contain more complex functionality such as including cryptocurrency w
 
 # Topic: Post-humanism
 * Book: Accelerando, by Charles Stross - http://www.antipope.org/charlie/blog-static/fiction/accelerando/accelerando-intro.html
+* Overview of and topical guide to transhumanism: https://en.wikipedia.org/wiki/Outline_of_transhumanism
+* Creation and realization of a new strategy for the development of humanity (no FLOSS?) http://2045.com/
 
 # Topic: Augmenting/amplifying human intellect
 * Paper: Augmenting human intellect: a conceptual framework, by Douglas C. Engelbart - http://www.dougengelbart.org/pubs/augment-3906.html
