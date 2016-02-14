@@ -106,3 +106,5 @@ Hashes can contain more complex functionality such as including cryptocurrency w
 * NAM microphone: https://www.youtube.com/watch?v=I5dVILReCHQ
 * Biowatch: http://biowatch.ch/ (vein reader)
 * Magic mirror: http://hackaday.com/2015/12/30/magic-mirror-on-the-wall-is-pi-or-esp-fairest-of-all
+* RePhone an OpenSource phone ? : http://www.seeedstudio.com/forum/viewtopic.php?f=71&t=6668
+
