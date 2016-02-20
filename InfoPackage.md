@@ -1,5 +1,5 @@
 # Introduction
-We believe that a number of industry disrupting technologies are at our doorstep, exciting technologies that will allow us to connect in more effective and meaningful ways. We believe that with this comes a an opportunity to rethink our technological path, to examine our way of life, and what it means to be a human in the 21st century.
+We believe that a number of industry disrupting technologies are at our doorstep, exciting technologies that will allow us to connect in more effective and meaningful ways. We believe that with this comes an opportunity to rethink our technological path, to examine our way of life, and what it means to be a human in the 21st century.
 
 The Human Web Project is a movement to build a new application stack on top of these disruptive technologies, to increase collective IQ, and augment human capability
 
